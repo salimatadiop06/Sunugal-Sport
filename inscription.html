@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!--header-->
+    <header>
+        <!--logo de notre salle de sport-->
+        <div class="log">
+            <a href="index.html">
+                <img src="images/Logo SS221.jfif" alt="" class="logo">
+            </a>
+        </div>
+        <!--barre de navigation-->
+        <nav class="nav">
+            <a href="index.html">Accueil</a>
+            <a href="programmes.html">Programmes</a>
+            <a href="tarifs.html">Tarifs</a>
+            <a href="coachs.html">Coachs</a>
+            <a href="inscription.html">Inscription</a>
+        </nav>
+    </header>
+    <!--la partie principale-->
+    <main>
+        <div class="cont">
+            <div class="cont-form">
+                <!--titre et message de bienvenue du formulaire-->
+
+                <head>
+                    <h2>Formulaire d'inscription</h2>
+                    <p>Remplissez le formulaire ci-dessous pour nous rejoindre.</p>
+                </head>
+                <!--le formulaire en question-->
+                <form action="">
+                    <div class="champ">
+                        <label for="name">Nom complet</label>
+                        <input type="text" name="name" id="name" required>
+                    </div>
+                    <div class="ligne">
+                        <div class="champ">
+                            <label for="e-mail">Adresse e-mail</label>
+                            <input type="email" name="e-mail" id="e-mail" required>
+                        </div>
+                        <div class="champ">
+                            <label for="tel">Numéro de teléphone</label>
+                            <input type="tel" name="tel" id="tel" required>
+                        </div>
+                    </div>
+                    <div class="ligne">
+                        <div class="champ">
+                            <label for="programme">Programme souhaité</label>
+                            <select name="programme" id="programme">
+                                <option value="">Selectionner..</option>
+                                <option value="muscu">Musculation</option>
+                                <option value="fit">Fitness</option>
+                                <option value="boxe">Boxe</option>
+                                <option value="yoga">Yoga et bien être</option>
+                                <option value="cardio">Cardio Training</option>
+                                <option value="cross">CrossFit</option>
+                            </select>
+                        </div>
+                        <div class="champ">
+                            <label for="formule">Formule choisie</label>
+                            <select name="formule" id="formule" required>
+                                <option value="">Selectionner..</option>
+                                <option value="mens">Mensuel</option>
+                                <option value="trim">Trimestriel</option>
+                                <option value="an">Annuel</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="champ">
+                        <label for="message">Message</label>
+                        <textarea name="message" id="message" rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="btn4">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </main>
+    <!--pied de page-->
+    <footer>
+        <!--cordonnees de la salle-->
+        <div class="rectangle3">
+            <div class="card2">
+                <div class="nomicone">
+                    <i class="fa-solid fa-location-dot"></i><strong>Adresse</strong>
+                </div>
+                <small>Avenue Pape Bouba Diop <br>
+                    Dakar,Senegal
+                </small>
+            </div>
+            <div class="card2">
+                <div class="nomicone">
+                    <i class="fa-solid fa-phone"></i><strong>Téléphone</strong>
+                </div>
+                <small>77 911 47 88 <br>
+                    78 445 28 09
+                </small>
+            </div>
+            <div class="card2">
+                <div class="nomicone">
+                    <i class="fa-regular fa-envelope"></i><strong>Email</strong>
+                </div>
+                <small><a href="mailto:Sunugalsport221@hotmail.sn"
+                        style="text-decoration: none; color: inherit;">Sunugalsport221@hotmail.sn</a></small>
+
+            </div>
+        </div>
+        <!--reseaux sociaux de notre salle-->
+        <div class="rectangle4">
+            <div class="rs">
+                <a href="https://instagram.com/sunugalsport221" target="_blank"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="https://facebook.com/sunugalsport221" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://linkedin.com/sunugalsport221" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://x.com/sunugalsport221" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+            <!--copyright-->
+            <div class="text">Copyright © 2026 SUNUGAL SPORT 221. Tous droits réservés.</div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
